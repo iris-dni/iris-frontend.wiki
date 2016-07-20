@@ -7,7 +7,7 @@ $ npm run test
 For TDD you can watch the code for changes and run tests automatically with
 
 ```bash
-$ npm run watch:test
+$ npm run test:watch
 ```
 
 # Testing libraries
