@@ -1,5 +1,3 @@
-## Theming a "private fork"
-
 1. Create an empty [new private repository](https://github.com/new) on your Github account, select the "Private" option, then click Create.
 2. On the following screen near the bottom, click "Import"
 <img alt="" src="https://cloud.githubusercontent.com/assets/547148/18585656/80543416-7c18-11e6-8ecf-017cd85923c1.png">
