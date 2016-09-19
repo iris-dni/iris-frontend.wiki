@@ -1,7 +1,7 @@
 Create an empty [new private repository](https://github.com/new) on your Github account, select the "Private" option, then click Create.
 
 On the following screen near the bottom, click "Import"
-<img alt="" src="https://cloud.githubusercontent.com/assets/547148/18585656/80543416-7c18-11e6-8ecf-017cd85923c1.png">
+> <img alt="" src="https://cloud.githubusercontent.com/assets/547148/18585656/80543416-7c18-11e6-8ecf-017cd85923c1.png">
 
 Paste `https://github.com/iris-dni/iris-frontend` into the field that says _Your old repository’s clone URL_, then click "Begin import".
 
