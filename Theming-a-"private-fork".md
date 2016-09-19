@@ -4,22 +4,16 @@
 3. Paste `https://github.com/iris-dni/iris-frontend` into the field that says _Your old repository’s clone URL_, then click "Begin import".
 4. Wait a few moments while the `iris-dni/iris-frontend` repo imports into your private fork.
 5. Clone **your** repo to your local machine.
-
 ```
 $ git clone https://github.com/yourname/private-repo.git
 $ cd private-repo/
 ```
-
 6. Install the project
-
 ```
 $ npm install
 ```
-
 7. Edit the contents of `./src/theme/` folder to customize styles.
-
 8. Fetch upstream changes by running:
-
 ```
 $ npm run update
 ```
