@@ -1,8 +1,11 @@
-1. Create an empty [new private repository](https://github.com/new) on your Github account, select the "Private" option, then click Create.
-2. On the following screen near the bottom, click "Import"
+Create an empty [new private repository](https://github.com/new) on your Github account, select the "Private" option, then click Create.
+
+On the following screen near the bottom, click "Import"
 <img alt="" src="https://cloud.githubusercontent.com/assets/547148/18585656/80543416-7c18-11e6-8ecf-017cd85923c1.png">
-3. Paste `https://github.com/iris-dni/iris-frontend` into the field that says _Your old repository’s clone URL_, then click "Begin import".
-4. Wait a few moments while the `iris-dni/iris-frontend` repo imports into your private fork.
+
+Paste `https://github.com/iris-dni/iris-frontend` into the field that says _Your old repository’s clone URL_, then click "Begin import".
+
+Wait a few moments while the `iris-dni/iris-frontend` repo imports into your private fork.
 
 Clone **your** repo to your local machine.
 ```
