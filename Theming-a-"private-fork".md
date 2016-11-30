@@ -22,5 +22,5 @@ Edit the contents of `./src/theme/` folder to customize styles.
 
 Fetch upstream changes by running:
 ```
-$ npm run update
+$ npm run update-iris
 ```
