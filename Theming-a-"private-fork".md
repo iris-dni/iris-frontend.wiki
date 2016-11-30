@@ -32,7 +32,9 @@ Edit the contents of your theme, including HTML includes for the header and foot
 
 Use the Sass files in `asset/styles` to over-write core colours and typography via maps.
 
-You can also over-write any Javascript config for the project within the `config.js` file, along with custom translation strings via `translations.js`.
+You can also over-write any Javascript config for the project within the `config.js` file in your theme. For a list of all available settings, see the main `./src/settings/config.js` settings file.
+
+Custom translation strings can be added via `translations.js` in your theme folder.
 
 For all settings, a deep-merge is performed so only additions are required. Defaults will be used otherwise. 
 
