@@ -18,9 +18,25 @@ Install the project
 $ npm install
 ```
 
-Edit the contents of `./src/theme/` folder to customize styles.
+## Theming
 
-Fetch upstream changes by running:
+Duplicate the `./src/theme/` folder to a new folder for your custom theme to live.
+
+Add the path to this folder to the `.env` file under the `THEME_PATH` variable, e.g
+
+```
+THEME_PATH=themes/mytheme
+```
+
+Edit the contents of your theme, including HTML includes for the header and footer (for webfonts, scripts).
+
+You can also over-write any config for the project within the `config.js` file, along with custom translation strings via `translations.js`. A deep-merge is performed so only additions are required, defaults will be used otherwise. 
+
+## Updating
+
+Fetch upstream changes to the IRIS software at any time by running:
 ```
 $ npm run update-iris
 ```
+
+A feature branch will be automatically created and pushed for you to create a pull request and review, before merging.
