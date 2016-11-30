@@ -30,7 +30,9 @@ THEME_PATH=themes/mytheme
 
 Edit the contents of your theme, including HTML includes for the header and footer (for webfonts, scripts).
 
-You can also over-write any config for the project within the `config.js` file, along with custom translation strings via `translations.js`. A deep-merge is performed so only additions are required, defaults will be used otherwise. 
+Use the Sass files in `asset/styles` to over-write core colours and typography via maps. You can also over-write any config for the project within the `config.js` file, along with custom translation strings via `translations.js`.
+
+For all settings, a deep-merge is performed so only additions are required. Defaults will be used otherwise. 
 
 ## Updating
 
